@@ -1,0 +1,25 @@
+{
+  "name": "Aion — Sınıf Zamanlayıcı",
+  "short_name": "Aion",
+  "description": "Öğretmenler için geri sayım, kronometre ve sessiz sınıf ölçeri.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B0F18",
+  "theme_color": "#111522",
+  "categories": ["education", "productivity", "utilities"],
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Geri sayım", "short_name": "Geri sayım", "url": "./index.html#tab0", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Kronometre", "short_name": "Kronometre", "url": "./index.html#tab1", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Sessiz Sınıf", "short_name": "Sessiz Sınıf", "url": "./index.html#tab2", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
